@@ -1,1 +1,0 @@
-variabe="jhhyui"
